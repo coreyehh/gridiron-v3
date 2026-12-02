@@ -7,7 +7,7 @@
   ],
   "validation_year": 2024,
   "heldout_year": 2025,
-  "evaluated_at_utc": "2026-11-24T21:29:28.460733+00:00",
+  "evaluated_at_utc": "2026-12-02T09:22:53.406771+00:00",
   "sources": [
     "nflverse player-week stats",
     "nflverse play-by-play"
@@ -20,19 +20,19 @@
   "results": [
     {
       "market": "receptions",
-      "train_n": 2923,
+      "train_n": 2926,
       "validation_n": 1004,
       "test_n": 977,
       "selection": "RB prior-position and lagged usage, postgame-observed player-week caveat",
       "status": "evaluated",
       "baseline": {
-        "mae": 1.2886356705631385,
-        "rmse": 1.6461990004685796,
+        "mae": 1.2884365422535828,
+        "rmse": 1.6462198095627398,
         "alpha": 1.0
       },
       "opportunity": {
-        "mae": 1.2756719991126495,
-        "rmse": 1.6339226518001568,
+        "mae": 1.2754370799368195,
+        "rmse": 1.6339085573499599,
         "alpha": 100.0
       },
       "opportunity_mae_change_pct": 1.01,
@@ -40,22 +40,22 @@
     },
     {
       "market": "receiving_yards",
-      "train_n": 2350,
+      "train_n": 2355,
       "validation_n": 820,
       "test_n": 740,
       "selection": "RB prior-position and lagged usage, postgame-observed player-week caveat",
       "status": "evaluated",
       "baseline": {
-        "mae": 13.538996599698102,
-        "rmse": 18.5581076059828,
+        "mae": 13.536902297944417,
+        "rmse": 18.557733739278735,
         "alpha": 1.0
       },
       "opportunity": {
-        "mae": 13.414392088107677,
-        "rmse": 18.421527752727812,
+        "mae": 13.411400045343253,
+        "rmse": 18.421517938977534,
         "alpha": 100.0
       },
-      "opportunity_mae_change_pct": 0.92,
+      "opportunity_mae_change_pct": 0.93,
       "improves_on_same_population": true
     }
   ],
@@ -63,31 +63,31 @@
     {
       "season": 2021,
       "rows": 49922,
-      "sha256": "0d0222bdfc56af39e43f82cff0d02f47e2b5311776daf59a89254dd12e5e9f20",
+      "sha256": "525f86e44e53ca39d51931816b464e76a3522491e295af957dc397ad458aa4e4",
       "source": "https://github.com/nflverse/nflverse-data/releases/download/pbp/play_by_play_2021.parquet"
     },
     {
       "season": 2022,
       "rows": 49434,
-      "sha256": "167dff9290b11a47822157443af586877b38de1b6a90e41f95ac52e524cf4bb3",
+      "sha256": "4c5cb1a1659ee858fcef2fbe33f5cbf5de6c9a3e4d2cd9ed89209092ff0b4d63",
       "source": "https://github.com/nflverse/nflverse-data/releases/download/pbp/play_by_play_2022.parquet"
     },
     {
       "season": 2023,
       "rows": 49665,
-      "sha256": "e8200fde627d460975cfe5d91c355702fcf931b747671d4e5eb972270265ec88",
+      "sha256": "110cff7521eb00d6c93b9b9fce34676687158b069e917b93943518fd8b0db053",
       "source": "https://github.com/nflverse/nflverse-data/releases/download/pbp/play_by_play_2023.parquet"
     },
     {
       "season": 2024,
       "rows": 49492,
-      "sha256": "6e6996601f9c29dd10c8d6a15eca255b836ba1dd4718f12bfb69137da1e07c1e",
+      "sha256": "01c6467c21672ef192dcd1cff42604be378dcda4fa7476f3d0f7c0e509775a3f",
       "source": "https://github.com/nflverse/nflverse-data/releases/download/pbp/play_by_play_2024.parquet"
     },
     {
       "season": 2025,
       "rows": 48771,
-      "sha256": "6b7f629136def21702592bf7d70876d746aafe3207c675d9920632e9d7fd6d2d",
+      "sha256": "4137176d4fd558c95a9d857509452ac22c1b3d043a963471aff5fb66c666c7ce",
       "source": "https://github.com/nflverse/nflverse-data/releases/download/pbp/play_by_play_2025.parquet"
     }
   ],
@@ -95,6 +95,6 @@
     "pbp_team_weeks": 2718,
     "matched_player_weeks": 89504,
     "total_player_weeks": 94848,
-    "rb_lagged_target_share_observations": 7387
+    "rb_lagged_target_share_observations": 7441
   }
 }
