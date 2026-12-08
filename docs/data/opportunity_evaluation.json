@@ -7,7 +7,7 @@
   ],
   "validation_year": 2024,
   "heldout_year": 2025,
-  "evaluated_at_utc": "2026-12-02T09:22:53.406771+00:00",
+  "evaluated_at_utc": "2026-12-08T22:37:08.870875+00:00",
   "sources": [
     "nflverse player-week stats",
     "nflverse play-by-play"
