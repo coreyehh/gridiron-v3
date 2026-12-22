@@ -7,7 +7,7 @@
   ],
   "validation_year": 2024,
   "heldout_year": 2025,
-  "evaluated_at_utc": "2026-12-16T05:12:19.550432+00:00",
+  "evaluated_at_utc": "2026-12-22T18:14:13.914332+00:00",
   "sources": [
     "nflverse player-week stats",
     "nflverse play-by-play"
@@ -63,38 +63,38 @@
     {
       "season": 2021,
       "rows": 49922,
-      "sha256": "525f86e44e53ca39d51931816b464e76a3522491e295af957dc397ad458aa4e4",
+      "sha256": "4fa691f7e5db3c4ddb61b244f221e993779380166ed6cd20da7673a5bf3cc176",
       "source": "https://github.com/nflverse/nflverse-data/releases/download/pbp/play_by_play_2021.parquet"
     },
     {
       "season": 2022,
       "rows": 49434,
-      "sha256": "4c5cb1a1659ee858fcef2fbe33f5cbf5de6c9a3e4d2cd9ed89209092ff0b4d63",
+      "sha256": "0016adff5a7aa07463042cabea026fd2e002d2fa013f54ee7a4650b90181e59f",
       "source": "https://github.com/nflverse/nflverse-data/releases/download/pbp/play_by_play_2022.parquet"
     },
     {
       "season": 2023,
       "rows": 49665,
-      "sha256": "110cff7521eb00d6c93b9b9fce34676687158b069e917b93943518fd8b0db053",
+      "sha256": "9e829a9dc15d240de5254e4c1dc965507a980bc30db59ec80293505c09c0005f",
       "source": "https://github.com/nflverse/nflverse-data/releases/download/pbp/play_by_play_2023.parquet"
     },
     {
       "season": 2024,
       "rows": 49492,
-      "sha256": "01c6467c21672ef192dcd1cff42604be378dcda4fa7476f3d0f7c0e509775a3f",
+      "sha256": "21965d501d33380e2f20a0b3330be18317c0111eb22e0b58e06f58c8dbc628d9",
       "source": "https://github.com/nflverse/nflverse-data/releases/download/pbp/play_by_play_2024.parquet"
     },
     {
       "season": 2025,
       "rows": 48771,
-      "sha256": "4137176d4fd558c95a9d857509452ac22c1b3d043a963471aff5fb66c666c7ce",
+      "sha256": "2630195f81ef6ddbcc163fd9167eff2ea7a6a0a2bfc38fefbaaa59e7f5897321",
       "source": "https://github.com/nflverse/nflverse-data/releases/download/pbp/play_by_play_2025.parquet"
     }
   ],
   "quality": {
     "pbp_team_weeks": 2718,
-    "matched_player_weeks": 89504,
-    "total_player_weeks": 94848,
+    "matched_player_weeks": 89415,
+    "total_player_weeks": 94738,
     "rb_lagged_target_share_observations": 7441
   }
 }

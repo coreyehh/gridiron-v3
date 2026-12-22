@@ -1,45 +1,45 @@
 {
   "status": "historical_data_validated",
-  "updated_at_utc": "2026-12-16T05:12:09.355744+00:00",
+  "updated_at_utc": "2026-12-22T18:14:02.844094+00:00",
   "seasons": [
     {
       "season": 2021,
-      "rows": 18969,
-      "sha256": "15661a47a0d4654b2b8b4f6526398acc7f5a6f3d639f3e28f45c6fca6f5956a3",
+      "rows": 18947,
+      "sha256": "e271f6c83b2721412fd652616df17c71f3f2f0201339307f812e852c3dc57eb8",
       "source": "https://github.com/nflverse/nflverse-data/releases/download/stats_player/stats_player_week_2021.parquet",
       "status": "validated"
     },
     {
       "season": 2022,
-      "rows": 18831,
-      "sha256": "9f38a157735f3040d8740e10e099506ded0f070857a0f055d46067e6c9fd8ac4",
+      "rows": 18809,
+      "sha256": "b31f6543a42684aa7f83d45ca95a251b155fcf7866fbb1b3c82809cac32c7069",
       "source": "https://github.com/nflverse/nflverse-data/releases/download/stats_player/stats_player_week_2022.parquet",
       "status": "validated"
     },
     {
       "season": 2023,
-      "rows": 18643,
-      "sha256": "c70d91e5c394f51093bda6185e69186eeb83e4ac38b7209a3dec3362e44be012",
+      "rows": 18621,
+      "sha256": "634301a0b960bce2f4f3b182fdc798c81f2ec1d1e1143fc8f5febf7248808821",
       "source": "https://github.com/nflverse/nflverse-data/releases/download/stats_player/stats_player_week_2023.parquet",
       "status": "validated"
     },
     {
       "season": 2024,
-      "rows": 18983,
-      "sha256": "59002f5c80e7dc536713ab8ab6ef7053b385957585ec3dec2929370566b5eabd",
+      "rows": 18961,
+      "sha256": "72747f9277abd2cd3d4b3a172ba389d5eebcdc74727159ba7c16bd220767cf6a",
       "source": "https://github.com/nflverse/nflverse-data/releases/download/stats_player/stats_player_week_2024.parquet",
       "status": "validated"
     },
     {
       "season": 2025,
-      "rows": 19422,
-      "sha256": "e2d7b4c151194bbc3e774f42756d110139085207fa7f0c0cafd0ee10113f8e2e",
+      "rows": 19400,
+      "sha256": "dc8496041f45d10b929686e09d294426a682071aca674492c4aa8985d8773be3",
       "source": "https://github.com/nflverse/nflverse-data/releases/download/stats_player/stats_player_week_2025.parquet",
       "status": "validated"
     }
   ],
-  "player_week_rows": 94848,
-  "feature_rows": 94848,
+  "player_week_rows": 94738,
+  "feature_rows": 94738,
   "verified_prop_prices": false,
   "calibrated_probabilities": false,
   "backtested_roi": false
